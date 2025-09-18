@@ -1,0 +1,23 @@
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+.btn {
+  color: #fffefe;
+  font-weight: bold;
+  background-color: rebeccapurple;
+  
+}
+
+*{
+    margin:10;
+    padding:20;
+    box-sizing: boarder-box;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
